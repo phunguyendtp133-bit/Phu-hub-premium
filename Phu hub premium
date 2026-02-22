@@ -1,0 +1,1 @@
+getgenv().color = Yellow (255,255,0)  getgenv().logo = "rbxassetid://99371755221948" --  getgenv().name = "phu hub premium" loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/banana.lua"))() 
